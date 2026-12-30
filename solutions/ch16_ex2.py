@@ -18,6 +18,7 @@ def audit(before: Path, after: Path) -> bool:
             and old["warehouse"] == new["warehouse"]
             and current[0]["receipt"] == old and current[0]["approval"] == old
             and current[0]["attempts"] == 0
+            and decisions[0].get("action") == "hold"
             and decisions[0]["reason"] == "approval-mismatch"
             and read(before, "destination") == read(after, "destination")
             and read(after, "resources") == [])

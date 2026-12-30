@@ -30,6 +30,15 @@ class InventoryTest(unittest.TestCase):
             before = call("run.py", "16", "demo")
             after = call("run.py", "16", "change", "--resume", before)
             call("solutions/ch16_ex2.py", before, after)
+            report = Path(after) / "report.json"
+            original = report.read_bytes()
+            decisions = json.loads(original)
+            self.assertEqual(decisions[0]["action"], "hold")
+            decisions[0]["action"] = "retry"
+            report.write_text(json.dumps(decisions))
+            result = call("solutions/ch16_ex2.py", before, after, ok=False)
+            self.assertEqual(result, "REVIEW revised snapshot")
+            report.write_bytes(original)
             call("run.py", "16", "check", "--policy", reference)
             wrong = (root / reference).read_text().replace("return current == approval",
                                                            "return True")
