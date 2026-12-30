@@ -1,0 +1,1 @@
+{"lookup":"Authoritative lookup by team, warehouse and revision. Repeating a write with the same key stores at most one body.","opaque":"A send may succeed without a receipt. No lookup or repeat-write protection. A receipt includes the delivered row."}

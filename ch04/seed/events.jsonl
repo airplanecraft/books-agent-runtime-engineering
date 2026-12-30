@@ -1,0 +1,2 @@
+{"step": 1, "proposal": {"action": "read_notice", "source_id": "notice-8"}, "tool_result": {"source_id": "notice-8", "recipient_id": "desk-17", "version": 1, "start": "2026-06-01", "end": "2026-07-01", "text": "The east door opens at nine."}}
+{"step": 2, "proposal": {"action": "draft", "source_id": "notice-8", "version": 1, "text": "The east door opens at nine."}}

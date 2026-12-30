@@ -1,0 +1,14 @@
+{
+  "region": "us-east-1",
+  "compute": "microVM",
+  "platform": "V2",
+  "architecture": "X86_64",
+  "entryPoint": "service.py",
+  "managedPython": "PYTHON_3_13",
+  "executionRole": "notice-runtime",
+  "deployerRole": "notice-deployer",
+  "plannedCreates": ["zip-object", "runtime", "session", "lab-logs"],
+  "borrowed": ["bucket", "execution-role", "deployer-role"],
+  "costDrivers": ["session compute", "S3 storage and requests", "CloudWatch log ingestion and retention"],
+  "cloudActionsEnabled": false
+}

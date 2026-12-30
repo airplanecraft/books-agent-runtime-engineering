@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "mode": "demo",
+  "attempts": [
+    {
+      "task_id": "brief-001",
+      "session_id": "s1",
+      "attempt_id": "a1",
+      "recipient_id": "desk-17",
+      "business_date": "2026-06-08",
+      "edition": 1,
+      "pid": 53761
+    },
+    {
+      "task_id": "brief-001",
+      "session_id": "s2",
+      "attempt_id": "a2",
+      "recipient_id": "desk-17",
+      "business_date": "2026-06-08",
+      "edition": 1,
+      "pid": 53762
+    }
+  ]
+}

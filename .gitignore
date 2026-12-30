@@ -1,0 +1,9 @@
+work/
+__pycache__/
+*.pyc
+
+.env
+.env.*
+.venv/
+.DS_Store
+my-alert/

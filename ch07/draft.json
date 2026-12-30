@@ -1,0 +1,17 @@
+{
+  "recipient_id": "desk-17",
+  "display_name": "Lee",
+  "business_date": "2026-06-08",
+  "edition": 1,
+  "task_id": "brief-001",
+  "source_id": "notice-8",
+  "text": "The east door opens at nine.",
+  "evidence": {
+    "source_id": "notice-8",
+    "recipient_id": "desk-17",
+    "version": 1,
+    "start": "2026-06-01",
+    "end": "2026-07-01",
+    "text": "The east door opens at nine."
+  }
+}
